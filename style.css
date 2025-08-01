@@ -1,0 +1,548 @@
+/* Basic styling for the email button */
+.email-button {
+    position: fixed;
+    left: 10px;    /* Position on the left side */
+    bottom: 20px;  /* Distance from the bottom of the page */
+    padding: 10px 20px;
+    background-color: transparent; /* Transparent background */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+    border: 2px solid white; /* Add a white border */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s, transform 0.3s, border-color 0.3s;
+}
+
+/* Hover effect */
+.buy-button:hover {
+    background-color: #00ffaa; /* Green background on hover */
+    color: black; /* Change text color on hover for better contrast */
+    border-color: #00ffaa; /* Change border color to green */
+    transform: scale(1.05); /* Slight scale up effect */
+}
+.buy-button {
+    position: fixed;
+    left: 10px;    /* Position on the left side */
+    top: 20px;  /* Distance from the bottom of the page */
+    padding: 10px 20px;
+    background-color: transparent; /* Transparent background */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+    border: 2px solid white; /* Add a white border */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s, transform 0.3s, border-color 0.3s;
+}
+
+/* Hover effect */
+.email-button:hover {
+    background-color: #00ffaa; /* Green background on hover */
+    color: black; /* Change text color on hover for better contrast */
+    border-color: #00ffaa; /* Change border color to green */
+    transform: scale(1.05); /* Slight scale up effect */
+}
+
+
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: black; #url('https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ280dnI0aGVwN2VlYXplYWhhZDk1Y3dkZjlkdnFqa2hsNzZhNXl5NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QIZJe3DHQ20gg/giphy.gif') no-repeat center center;
+      background-size: cover;
+      font-family: Share Tech Mono, monospace;
+      font: 28px,
+    }
+@keyframes gifTransition {
+  0% {
+    background: url('https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTJidnZ3ZXc2Z3NseHRvcGtsdDlnNWt0NXZmZ3ByaG8wZm44eWNyYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/eYrKhenn1mjGt8jQdi/giphy.gif') no-repeat center center;
+    background-size: cover;
+  }
+  5%{ background: url('https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmxibWMwYjIzYWg0NHR2Y2NlejhrdGhhbWIycDN0eHN0Y3h3NWRrYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT1R9WfITPob8cf93q/giphy.gif') no-repeat center center;
+    background-size: cover;}
+  10% {
+    background: url('https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmxibWMwYjIzYWg0NHR2Y2NlejhrdGhhbWIycDN0eHN0Y3h3NWRrYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT1R9WfITPob8cf93q/giphy.gif') no-repeat center center;
+    background-size: cover;
+  }
+  15% {
+    background: url('https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYng3MTJjcTIycmd5dG5meWZ5NTBvcHlwaWV0cm5nNmYwcHJpYTR3ZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/N43iolnh53IoyCjYp4/giphy.gif') no-repeat center center;
+    background-size: cover;
+  }
+
+  20%{ background: url('https://media1.tenor.com/m/iVe379jHOJIAAAAC/hacker-hack.gif') no-repeat center center;
+    background-size: cover;}
+
+ 25% {
+    background: url('https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmxibWMwYjIzYWg0NHR2Y2NlejhrdGhhbWIycDN0eHN0Y3h3NWRrYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT1R9WfITPob8cf93q/giphy.gif') no-repeat center center;
+    background-size: cover;
+  }
+  45% {
+    background: url('https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExb3F1cWgweWVwMXU3cWt0YjZnMGJxcm1rZnFpM2gxOWI4dnZlMXhrbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/doXBzUFJRxpaUbuaqz/giphy.gif') no-repeat center center;
+    background-size: cover;
+  }
+  60% {
+    background: url('https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ280dnI0aGVwN2VlYXplYWhhZDk1Y3dkZjlkdnFqa2hsNzZhNXl5NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QIZJe3DHQ20gg/giphy.gif') no-repeat center center;
+    background-size: cover;
+  }
+  100% {
+    background: url('https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ280dnI0aGVwN2VlYXplYWhhZDk1Y3dkZjlkdnFqa2hsNzZhNXl5NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QIZJe3DHQ20gg/giphy.gif') no-repeat center center;
+    background-size: cover;
+  }
+}
+
+/* Apply the animation to the body or the specific container */
+body {
+  animation: gifTransition 50s infinite;
+}
+    .container {
+      position: relative;
+    }
+
+    .flip-button {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      padding: 15px 30px;
+      background-color: #ff0080;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 18px;
+      text-transform: uppercase;
+      box-shadow: 0 0 20px rgba(255, 0, 128, 0.9);
+      transition: background-color 0.3s, transform 0.3s;
+      z-index: 10;
+    }
+
+    .flip-button:hover {
+      background-color: #ff66b2;
+      transform: scale(1.05);
+    }
+
+    .flip-container {
+      perspective: 1000px;
+    }
+
+    .flip-card {
+  width: 900px;
+  height: 461px;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.8s;
+}
+
+/* Mobile-friendly width override */
+@media screen and (max-width: 768px) {
+  .flip-card {
+    width: 300px;
+    height: auto; /* Let height adjust naturally if needed */
+    aspect-ratio: 16 / 9; /* Maintain proper video shape */
+  }
+}
+
+    .flip-container.flip .flip-card {
+      transform: rotateY(180deg);
+    }
+
+    .flip-card-front, .flip-card-back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .flip-card-front {
+      z-index: 2;
+      transform: rotateY(0deg);
+    }
+
+    .flip-card-back {
+      transform: rotateY(180deg);
+      background-color: black;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .content {
+      width: 1000px;
+      height: 562px;
+      border-radius: 40px;
+      animation: 200s linear infinite brightness;
+      position: relative;
+    }
+
+    .container-full, .face {
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .container-full {
+      justify-content: center;
+      transform: scale(1);
+      animation: 200s linear infinite zoom-in;
+    }
+
+    .cube, .face {
+      width: 870px;
+      height: 190px;
+    }
+
+    .cube {
+      position: relative;
+      transform-style: preserve-3d;
+      perspective: 2000px;
+      perspective-origin: 51% 70%;
+    }
+
+    .face {
+      position: absolute;
+      background: transparent;
+      opacity: 0.5;
+    }
+
+    .top, .bottom {
+      width: 870px;
+      height: 870px;
+    }
+
+    .front {
+      transform: translateZ(435px);
+      display: none;
+    }
+
+    .back {
+      transform: translateZ(-435px) rotateY(180deg) scaleX(-1);
+    }
+
+    .left {
+      transform: translateX(-435px) rotateY(-90deg) scaleX(-1);
+    }
+
+    .right {
+      transform: translateX(435px) rotateY(90deg) scaleX(-1);
+    }
+
+    .top {
+      transform: translateY(-435px) rotateX(90deg) scaleY(-1);
+    }
+
+    .bottom {
+      transform: translateY(-245px) rotateX(-90deg) scaleY(-1);
+    }
+
+    .left p {
+      margin-left: 480px;
+      animation: 200s linear infinite left;
+    }
+
+    .back p {
+      margin-left: -390px;
+      animation: 200s linear infinite back;
+    }
+
+    .right p {
+      margin-left: -1260px;
+      animation: 200s linear infinite right;
+    }
+
+    p {
+      white-space: nowrap;
+      overflow: hidden;
+      font-weight: 400;
+      font-size:75px;
+      padding-top: 20px;
+      color: #fff;
+    }
+
+    span {
+      color: red;
+    }
+
+    .container-reflect {
+      position: absolute;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 380px;
+      filter: blur(10px);
+    }
+
+    .container-reflect .cube {
+      perspective-origin: 51% -30%;
+    }
+
+    .container-reflect .back {
+      transform: translateZ(-435px) rotateY(180deg) scaleX(-1) scaleY(-1);
+    }
+
+    .container-reflect .left {
+      transform: translateX(-435px) rotateY(-90deg) scaleX(-1) scaleY(-1);
+    }
+
+    .container-reflect .right {
+      transform: translateX(435px) rotateY(90deg) scaleX(-1) scaleY(-1);
+    }
+
+    .container-reflect p {
+      transform: scaleY(70%);
+    }
+
+    .hue {
+      top: 0;
+      left: 0;
+      z-index: 3;
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      mix-blend-mode: overlay;
+      background: radial-gradient(ellipse at center, #1e5799 0, #7db9e8 100%);
+      opacity: 1;
+      animation: 8s infinite filter-animation;
+    }
+
+    @keyframes left {
+      100% {
+        margin-left: -54000px;
+      }
+    }
+
+    @keyframes back {
+      100% {
+        margin-left: -54870px;
+      }
+    }
+
+    @keyframes right {
+      100% {
+        margin-left: -55740px;
+      }
+    }
+
+    @keyframes filter-animation {
+      0%, 100% {
+        filter: hue-rotate(0deg);
+      }
+      50% {
+        filter: hue-rotate(100deg);
+      }
+    }
+
+    @keyframes zoom-in {
+      0% {
+        transform: scale(1);
+      }
+      100% {
+        transform: scale(2.5);
+      }
+    }
+
+    @keyframes brightness {
+      0% {
+        filter: brightness(1) contrast(1);
+      }
+      100% {
+        filter: brightness(0.8) contrast(1.3);
+      }
+    }
+
+p1{
+  color: lime;
+  font-family: "Courier";
+  font-size: 20px;
+  margin: 10px 0 0 10px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+#blink{
+  animation: blink 1s infinite;
+}
+
+@keyframes blink{
+  to{opacity: .0;}
+}
+
+::selection{
+  background: black;
+}
+.console{
+		box-sizing: border-box;
+		padding: 15px;
+	width: 100%;
+	height: 180px;
+	font-family: "Courier";
+	background: #111;
+    color: lime;
+}
+
+input[type="text"]{
+	width: 100%;
+	font-family: "Courier";
+	background: black;
+	color: lime;
+	border: 0;
+	padding:15px;
+	font-size: 18px;
+}
+
+input[type="text"]:focus{
+	outline: none;
+}
+/* New heal button with transparent background and positioned at bottom-right */
+/* Default state for heal button with transparent background */
+.heal-button {
+    position: fixed;
+    right: 10px;   /* Position on the right side */
+    bottom: 20px;  /* Distance from the bottom of the page */
+    padding: 10px 20px;
+    background-color: transparent; /* Transparent background */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+    border: 2px solid white; /* White border */
+    box-shadow: none; /* Remove the glow effect */
+    transition: background-color 0.3s, transform 0.3s, border-color 0.3s;
+    display: inline-block; /* Ensures the button only takes up space as needed */
+    white-space: nowrap;  /* Prevents the button from breaking into multiple lines */
+}
+
+/* Hover effect */
+.heal-button:hover {
+    background-color: #66ffcc; /* Light green background on hover */
+    color: black; /* Change text color on hover */
+    border-color: #66ffcc; /* Change border color to light green */
+    transform: scale(1.05); /* Slight scale-up effect */
+}
+
+.df-button {
+    position: fixed;
+    right: 10px;   /* Position on the right side */
+    top: 20px;  /* Distance from the bottom of the page */
+    padding: 10px 20px;
+    background-color: transparent; /* Transparent background */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+    border: 2px solid white; /* White border */
+    box-shadow: none; /* Remove the glow effect */
+    transition: background-color 0.3s, transform 0.3s, border-color 0.3s;
+    display: inline-block; /* Ensures the button only takes up space as needed */
+    white-space: nowrap;  /* Prevents the button from breaking into multiple lines */
+}
+
+/* Hover effect */
+.df-button:hover {
+    background-color: #66ffcc; /* Light green background on hover */
+    color: black; /* Change text color on hover */
+    border-color: #66ffcc; /* Change border color to light green */
+    transform: scale(1.05); /* Slight scale-up effect */
+}
+
+
+
+
+
+.random-message {
+  position: fixed;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 28px;
+  color: red;
+  background: black;
+  padding: 20px 30px;
+  border: 2px solid red;
+  border-radius: 8px;
+  z-index: 9999;
+  opacity: 0.9;
+  white-space: nowrap;
+  box-shadow: 0 0 10px red;
+  pointer-events: none; /* Optional: so they don't block clicks */
+  transition: opacity 0.5s ease-out; /* Fade-out effect */
+}
+.random-message2 {
+  position: fixed;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 28px;
+  color: #00ffaa;
+  background: black;
+  padding: 20px 30px;
+  border: 2px solid #00ffaa;
+  border-radius: 8px;
+  z-index: 9999;
+  opacity: 0.9;
+  white-space: nowrap;
+  box-shadow: 0 0 10px #00ffaa;
+  pointer-events: none; /* Optional: so they don't block clicks */
+  transition: opacity 0.5s ease-out; /* Fade-out effect */
+}
+.error-message {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: "Courier New", Courier, monospace;
+  font-size: 28px;
+  color: red;
+  background: black;
+  padding: 20px 30px;
+  border: 2px solid red;
+  border-radius: 8px;
+  z-index: 9999;
+  opacity: 0.9;
+  white-space: nowrap;
+  box-shadow: 0 0 10px red;
+}
+
+.hidden {
+  display: none;
+}
+.aspect-box {
+  aspect-ratio: 16 / 9; /* or whatever ratio you want */
+  width: 100%;
+  max-width: 600px; /* optional */
+  background-color: lightgray;
+}
+#text-rain {
+  position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 999;
+}
+#text-rain2 {
+  position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 999;
+}
+#text-rain3 {
+  position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 999;
+}
